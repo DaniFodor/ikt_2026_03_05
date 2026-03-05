@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(241, 241, 241);
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+    float: left;
+
+}
+
+ul li a {
+  display: flex;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+#zold{
+    color: rgb(24, 155, 24);
+}
+
+.jobb{
+    float: right;
+}
+.jobb:hover{
+    cursor: grab;
+}
+
+.bal{
+    float: left;
+}
+
+a:hover{
+    text-decoration: none;
+    color: white;
+}
+
+.asd{
+    border: 1px rgba(206, 203, 203, 0.637) solid;
+    padding: 0;
+}
+
+.kep{
+    width: 100%;
+    display: block;
+}
+
+.container{
+    padding: 0;
+}
+
+.rang{
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+}
+
+.asd2{
+    padding: 5px 12px;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.tanar{
+    background-color: rgb(139, 42, 167);
+}
+.szulok{
+    background-color: rgba(216, 43, 43, 0.61);
+}
+
+.tanulo{
+    background-color: rgb(92, 197, 82);
+}
+
+.admin{
+    background-color: rgb(194, 27, 27);
+}
+
+.gombh{
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+}
+
+
+
+
+.jegymenu{
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+}
+
+.jegyvalasztok{
+    background-color: rgb(0, 119, 255);
+    padding: 5px 12px;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
